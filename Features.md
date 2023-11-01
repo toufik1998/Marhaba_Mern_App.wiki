@@ -8,10 +8,6 @@
 
 * Json Web Toke is used for user authentication.
 * Custom middleware (authMiddleware.js) is implemented to protect routes that require authentication.
-### CSRF Protection
-
-* CSRF protection is implemented using the csurf middleware.
-* CSRF tokens are generated for secure form submissions.
 
 ### Profile Management
 ##### Manager
