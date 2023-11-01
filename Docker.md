@@ -38,12 +38,14 @@ Maps port 1111 on the host to port 1111 in the container, allowing access to the
 Depends on the "mongo" service, ensuring that the "mongo" service is started before the server service.
 Reads environment variables from the ./server/.env file.
 Sets the NODE_ENV environment variable to development.
-The "mongo" service:
+
+.The "mongo" service:
 
 Uses the official mongo image from Docker Hub.
 Creates a volume named data-volume for persisting the MongoDB data.
 Maps port 27017 on the host to port 27017 in the container, allowing access to the MongoDB service from the host machine.
-The "client" service:
+
+.The "client" service:
 
 Builds a container for a client application using the Dockerfile in the ./client directory.
 Sets the container name to myreact-app.
@@ -51,8 +53,10 @@ Runs the command npm start inside the container.
 Mounts the ./client/ directory from the host to /usr/src/app inside the container, allowing live code reloading during development.
 Depends on the "server" service, ensuring that the "server" service is started before the client service.
 Maps port 3000 on the host to port 3000 in the container, allowing access to the client application from the host machine.
-The volumes section:
+
+.The volumes section:
 
 Defines a named volume called data-volume that is used by the "mongo" service to persist the MongoDB data.
-In summary, this docker-compose.yml file orchestrates the deployment and configuration of a Node.js server, a MongoDB database, and a client application. It sets up the necessary dependencies, environment variables, volume mounts, and port mappings to run the application as a set of interconnected containers.
+
+.In summary, this docker-compose.yml file orchestrates the deployment and configuration of a Node.js server, a MongoDB database, and a client application. It sets up the necessary dependencies, environment variables, volume mounts, and port mappings to run the application as a set of interconnected containers.
 
