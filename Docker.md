@@ -1,6 +1,7 @@
 # Docker configuration 
 ## 1 Create Dockerfile
 (CMD) docker build -t node-app .
+
 We use Dockerfile to build a Docker image for a Node.js Express backend application
 Now! Let's go through each section of the Dockerfile:
 1.1: FROM node:18.12-alpine
